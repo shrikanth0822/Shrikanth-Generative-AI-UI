@@ -1,0 +1,35 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .auth-input {
+    @apply w-full rounded-lg border border-gray-300 px-4 py-3;
+  }
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .auth-input {
+    @apply w-full px-4 py-3 rounded-lg border border-gray-300
+    bg-white/80 backdrop-blur
+    focus:outline-none focus:ring-2 focus:ring-indigo-500
+    placeholder-transparent;
+  }
+
+  .auth-label {
+    @apply absolute left-4 top-3 text-gray-500 text-sm
+    transition-all duration-200
+    peer-placeholder-shown:top-3.5
+    peer-placeholder-shown:text-base
+    peer-focus:-top-2 peer-focus:text-xs
+    peer-focus:text-indigo-600 bg-white px-1;
+  }
+
+  .error-text {
+    @apply text-sm text-red-600 mt-1;
+  }
+}
